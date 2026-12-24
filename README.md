@@ -102,6 +102,7 @@
 > Most new features can be toggled on/off in the mod's in-game options menu.
 
 - **v2.9.4**
+  - Fixed a second cursor showing in the inventory and other game menu tabs when playing with a controller and controller-style menus turned off
   - Android:
     - Fixed HUD icons overlapping the date box with [MobileUI](https://www.nexusmods.com/stardewvalley/mods/17652)
 - **v2.9.3**
