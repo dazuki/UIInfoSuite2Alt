@@ -1859,7 +1859,7 @@ internal class ModOptionsPageHandler : IDisposable
       IClickableMenu.drawHoverText(Game1.spriteBatch, gameMenu.hoverText, Game1.smallFont);
     }
 
-    Tools.DrawMouseCursor();
+    gameMenu.drawMouse(Game1.spriteBatch, ignore_transparency: true);
 
     if (_modOptionsTab.Value?.containsPoint(Game1.getMouseX(), Game1.getMouseY()) == true)
     {

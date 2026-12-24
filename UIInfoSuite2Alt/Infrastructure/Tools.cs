@@ -202,34 +202,6 @@ public static class Tools
     }
   }
 
-  public static void DrawMouseCursor()
-  {
-    if (!Game1.options.hardwareCursor)
-    {
-      int mouseCursorToRender = Game1.options.gamepadControls
-        ? Game1.mouseCursor + 44
-        : Game1.mouseCursor;
-      Rectangle what = Game1.getSourceRectForStandardTileSheet(
-        Game1.mouseCursors,
-        mouseCursorToRender,
-        16,
-        16
-      );
-
-      Game1.spriteBatch.Draw(
-        Game1.mouseCursors,
-        new Vector2(Game1.getMouseX(), Game1.getMouseY()),
-        what,
-        Color.White,
-        0.0f,
-        Vector2.Zero,
-        Game1.pixelZoom + Game1.dialogueButtonScale / 150.0f,
-        SpriteEffects.None,
-        1f
-      );
-    }
-  }
-
   /// <summary>Estimates the vanilla tooltip box bounds, replicating logic from IClickableMenu.drawHoverText.</summary>
   public static Rectangle EstimateVanillaTooltipBounds(Item item, bool informantSellPrice = false)
   {
