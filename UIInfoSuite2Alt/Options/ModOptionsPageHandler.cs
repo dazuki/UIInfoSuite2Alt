@@ -71,14 +71,6 @@ internal class ModOptionsPageHandler : IDisposable
 
   private List<ModOptionsElement> _currentTarget = null!;
 
-  private void OptionsSpacer(int rows = 1)
-  {
-    for (int i = 0; i < rows; i++)
-    {
-      _currentTarget.Add(new ModOptionsElement(""));
-    }
-  }
-
   private void RebuildVisibleList()
   {
     _optionsElements.Clear();
