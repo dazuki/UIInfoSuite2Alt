@@ -46,7 +46,7 @@ dotnet_style_require_accessibility_modifiers = for_non_interface_members:suggest
 csharp_preferred_modifier_order = public, private, protected, internal, file, new, static, abstract, virtual, sealed, readonly, override, extern, unsafe, volatile, async, required:suggestion
 
 # var usage
-csharp_style_var_for_built_in_types = false:suggestion
+csharp_style_var_for_built_in_types = false:none
 csharp_style_var_elsewhere = false:none
 
 # modern C# suggestions
@@ -166,6 +166,27 @@ resharper_suggest_var_or_type_simple_types_highlighting = hint
 resharper_web_config_module_not_resolved_highlighting = warning
 resharper_web_config_type_not_resolved_highlighting = warning
 resharper_web_config_wrong_module_highlighting = warning
+
+# Naming rule violations
+dotnet_diagnostic.IDE1006.severity = none
+
+# Roslynator: convert 'if' to 'return' statement
+dotnet_diagnostic.RCS1073.severity = none
+
+# Roslynator: mark local variable as const
+dotnet_diagnostic.RCS1118.severity = none
+
+# Roslynator: add parentheses when necessary
+dotnet_diagnostic.RCS1123.severity = none
+
+# Roslynator: unnecessary assignment
+dotnet_diagnostic.RCS1179.severity = none
+
+# Roslynator: order named arguments according to parameter order
+dotnet_diagnostic.RCS1205.severity = none
+
+# C# Dev Tools: use "is true" instead of "== true"
+dotnet_diagnostic.CDT1001.severity = none
 
 ##########
 ## CSharpier conflicting rules
