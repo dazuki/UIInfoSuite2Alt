@@ -103,6 +103,7 @@
 
 - **v2.9.4**
   - Fixed a second cursor showing in the inventory and other game menu tabs when playing with a controller and controller-style menus turned off
+  - Fixed the experience bar growing past its frame when a skill has more XP than the next level needs
   - Android:
     - Fixed HUD icons overlapping the date box with [MobileUI](https://www.nexusmods.com/stardewvalley/mods/17652)
 - **v2.9.3**
